@@ -518,14 +518,19 @@ export const resources = [
   },
   {
     slug: "ev-charger-suppliers-philippines",
-    seoTitle: "EV Charger Suppliers Philippines: Verified 2026 Guide",
-    title: "EV Charger Suppliers and Providers in the Philippines",
+    seoTitle: "EV Charging Companies Philippines: Verified 2026 List",
+    title: "EV Charging Companies and Charger Suppliers in the Philippines",
     description:
       "A source-backed 2026 directory of EV charger suppliers, installers, and charging-network operators in the Philippines, with services, equipment, and DOE verification guidance.",
     type: "Guide",
     image: "/Blog/ev-charger-charging-in-progress.webp",
     imageAlt: "EV charger supplied, installed, and operated in the Philippines",
     faqs: [
+      {
+        question: "What are the EV charging companies in the Philippines?",
+        answer:
+          "EV charging companies in the Philippines include VoltHub, ACMobility, CITA EV Charger, EVOxCharge, InterCharge, Solarius EV Charging, and Supernova. Their roles differ: some sell charger hardware, some install and maintain chargers, and some operate public charging networks or apps. VoltHub is DOE-accredited as a Supplier, Service provider, and Operator, and also builds solar carports with EV chargers.",
+      },
       {
         question: "Who supplies EV chargers in the Philippines?",
         answer:
@@ -627,6 +632,48 @@ export const resources = [
       },
     ],
   },
+  {
+    slug: "how-to-start-ev-charging-station-business-philippines",
+    seoTitle: "How to Start an EV Charging Station Business in the Philippines",
+    title: "How to Start an EV Charging Station Business in the Philippines (2026 Guide)",
+    description:
+      "Step-by-step guide to starting an EV charging station business in the Philippines: site and power requirements, AC vs DC, DOE and EVIDA rules, real margins, 3–6 month payback and solar carports.",
+    type: "Guide",
+    image: "/HomeBanner/volthub-solar-carport-hero.jpg",
+    imageAlt: "VoltHub solar carport with EV chargers in the Philippines",
+    faqs: [
+      {
+        question: "How do I start an EV charging station business in the Philippines?",
+        answer:
+          "Start with a site that already has a reliable electricity supply and enough parking or traffic, choose AC or DC chargers based on how long drivers stay, have a DOE-accredited EVCS provider design and install the station, secure the LGU electrical permit or Certificate of Inspection, and connect the chargers to an app and payment platform. With VoltHub, the site owner's minimum requirement is the basic electrical supply; VoltHub supplies the chargers and the platform and helps you run the station.",
+      },
+      {
+        question: "How much can an EV charging station earn in the Philippines?",
+        answer:
+          "Earnings depend on the margin per kWh and how much energy is sold. At VoltHub partner sites, electricity typically costs about ₱15–20 per kWh and charging is priced at about ₱28–35 per kWh, a gross margin of roughly ₱8–20 per kWh before platform and transaction fees.",
+      },
+      {
+        question: "How long is the payback period for an EV charging station in the Philippines?",
+        answer:
+          "At VoltHub partner sites with good utilization, AC charging stations have typically paid back in about 4–6 months and DC fast-charging stations in about 3–5 months. Payback at your site depends on charger cost, installation and electrical work, daily usage, electricity rate and your charging price, so ask for a site-specific estimate.",
+      },
+      {
+        question: "Do I need DOE accreditation to run an EV charging station?",
+        answer:
+          "Under the EVIDA (RA 11697) and DOE Department Circular DC2023-05-0011, entities that supply, install, maintain or operate charging stations for a fee are accredited as EVCS Providers, and commercial charging stations are registered with the DOE. Partnering with an accredited provider such as VoltHub (Accreditation No. DOE-EUMB-ANA-20260210003, Supplier, Service and Operator) covers the accredited scope of the work it performs.",
+      },
+      {
+        question: "Is a solar carport worth adding to an EV charging station?",
+        answer:
+          "A solar carport adds covered parking and generates electricity on site. VoltHub estimates that one solar carport system can cut a charging station's electricity cost by around 30%, which raises the margin on every kWh sold.",
+      },
+      {
+        question: "How much does VoltHub charge to help run a charging station?",
+        answer:
+          "VoltHub's platform fee is ₱2,500 per station per month. It covers listing the station in the VoltHub driver app, driver payments, charger monitoring, the revenue dashboard and monthly settlement.",
+      },
+    ],
+  },
 ];
 
 // Helper function to get resource by slug
@@ -639,7 +686,7 @@ export const faqs = [
   {
     question: "Can VoltHub run my charging station for me?",
     answer:
-      "Yes. Our charging operation service lists your station in the VoltHub app, handles payments, monitoring and driver support, and settles revenue to you monthly. Plans start at ₱1,500 per station per month, or connect an OCPP charger you already own.",
+      "Yes. Our charging operation service lists your station in the VoltHub app, handles payments, monitoring and driver support, and settles revenue to you monthly. Plans are ₱2,500 per station per month, or connect an OCPP charger you already own.",
   },
   {
     question: "How long does installation take?",

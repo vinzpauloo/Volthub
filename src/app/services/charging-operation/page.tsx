@@ -29,7 +29,7 @@ export default function ChargingOperationPage() {
             condominiums and fleets in the Philippines. Your station goes live in
             the VoltHub app, drivers pay by GCash or card, we monitor every
             charger and settle your revenue monthly. Plans start at{" "}
-            <strong>₱1,500 per station per month</strong>, or connect a charger
+            <strong>₱2,500 per station per month</strong>, or connect a charger
             you already own.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">

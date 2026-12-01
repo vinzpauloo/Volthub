@@ -28,7 +28,7 @@ const packages = [
   {
     name: "Volthub Charger + App",
     savings: "Save up to 20%",
-    price: "₱1,500",
+    price: "₱2,500",
     detail: "per station / month",
     subDetail: "5% commission · 2.5% app transaction fee",
     features: [
@@ -41,7 +41,7 @@ const packages = [
     ],
     fees: [
       { label: "Commission Fee", value: "5% per transaction" },
-      { label: "CSMS Monthly", value: "₱1,500 / station / month (first 3 months waived)" },
+      { label: "CSMS Monthly", value: "₱2,500 / station / month (first 3 months waived)" },
       { label: "App Transaction Fee", value: "2.5% per user payment" },
       { label: "Payment Gateway", value: "Standard processor rates (~2.9% + ₱15)" },
     ],
@@ -50,7 +50,7 @@ const packages = [
   {
     name: "App Package Only",
     savings: "Save up to 10%",
-    price: "₱2,000",
+    price: "₱2,500",
     detail: "per station / month",
     subDetail: "7% commission · ₱25,000 onboarding fee",
     features: [
@@ -63,7 +63,7 @@ const packages = [
     ],
     fees: [
       { label: "Commission Fee", value: "7% per transaction" },
-      { label: "CSMS Monthly", value: "₱2,000 / station / month" },
+      { label: "CSMS Monthly", value: "₱2,500 / station / month" },
       { label: "App Transaction Fee", value: "3% per user payment" },
       { label: "Onboarding Fee", value: "₱25,000 one-time setup & integration" },
     ],

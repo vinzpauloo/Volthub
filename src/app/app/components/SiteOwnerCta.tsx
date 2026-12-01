@@ -16,7 +16,7 @@ export function SiteOwnerCta(): React.ReactElement {
           <p className="text-gray-300">
             We supply or connect the chargers, list your site in the app, collect
             payments, monitor every charger and settle your revenue monthly. Plans
-            from ₱1,500 per station per month.
+            ₱2,500 per station per month.
           </p>
         </div>
         <Link

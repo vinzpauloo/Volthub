@@ -21,7 +21,7 @@ export default function OperationServiceSection() {
             Malls, hotels, offices, condos and fleet depots earn charging revenue without
             hiring a charging team. VoltHub lists your station in the driver app, collects
             GCash and card payments, monitors every charger over OCPP and pays you monthly.
-            From ₱1,500 per station per month, or connect a charger you already own.
+            ₱2,500 per station per month, or connect a charger you already own.
           </p>
         </div>
         <div className="cr-op-grid">

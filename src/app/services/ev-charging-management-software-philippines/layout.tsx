@@ -68,7 +68,7 @@ export default function ChargingSoftwareLayout({
       },
       {
         name: "Charger and App Operation Plan",
-        price: "2000",
+        price: "2500",
         unitText: "per station per month",
       },
     ],

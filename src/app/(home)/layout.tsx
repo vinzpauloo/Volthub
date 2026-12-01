@@ -5,9 +5,15 @@ import { jsonLd, seo } from "@/lib/seo";
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.volthub.ph";
 
 export const metadata: Metadata = {
-  title: "Solar, Battery & EV Charging Philippines",
-  description: "Cut power bills with solar, battery storage and EV charging across the Philippines. Custom systems for homes, businesses and off-grid sites.",
+  title: "EV Charging Stations & Solar Carports Philippines",
+  description: "DOE-accredited EV charging station provider in the Philippines: solar carports with EV chargers, AC/DC chargers, and a charging platform that helps site owners run stations, plus solar and battery storage.",
   keywords: [
+    "EV charging company Philippines",
+    "EV charging station provider Philippines",
+    "EV charging station business Philippines",
+    "DOE accredited EVCS provider",
+    "solar carport Philippines",
+    "solar carport EV charging station",
     "energy storage",
     "EV charging",
     "EV charger installation Philippines",
@@ -26,8 +32,8 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: siteUrl,
     siteName: "VoltHub Energy",
-    title: "Solar, Battery & EV Charging Philippines",
-    description: "Cut power bills with solar, battery storage and EV charging across the Philippines. Custom systems for homes, businesses and off-grid sites.",
+    title: "EV Charging Stations & Solar Carports Philippines",
+    description: "DOE-accredited EV charging station provider in the Philippines: solar carports with EV chargers, AC/DC chargers, and a charging platform that helps site owners run stations, plus solar and battery storage.",
     images: [
       {
         url: "/HomeBanner/banner1.png",
@@ -45,8 +51,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Solar, Battery & EV Charging Philippines",
-    description: "Cut power bills with solar, battery storage and EV charging across the Philippines.",
+    title: "EV Charging Stations & Solar Carports Philippines",
+    description: "DOE-accredited EV charging station provider in the Philippines: solar carports with EV chargers, charging platform, solar and battery storage.",
     images: ["/HomeBanner/banner1.png"],
     creator: "@VoltHubEnergy",
   },

@@ -37,7 +37,18 @@ export const organizationJsonLd = {
   logo: seo.logo,
   image: `${siteUrl}/HomeBanner/banner1.png`,
   description:
-    "VoltHub installs EV chargers and rooftop solar in the Philippines and operates EV charging stations for site owners through the VoltHub app and operator platform.",
+    "VoltHub is a DOE-accredited EV charging station provider in the Philippines (EVCS Provider - Service, Supplier and Operator, No. DOE-EUMB-ANA-20260210003). VoltHub builds solar carports with EV chargers, supplies AC and DC EV chargers and the VoltHub app and operator platform that helps site owners and partners run EV charging stations, and also installs solar and battery storage.",
+  slogan: "EV charging station provider in the Philippines",
+  knowsAbout: [
+    "EV charging stations",
+    "EV charging station business in the Philippines",
+    "Solar carport EV charging stations",
+    "EV charger installation",
+    "OCPP charging management software",
+    "EVIDA (RA 11697)",
+    "Solar energy",
+    "Battery energy storage",
+  ],
   foundingDate: "2025-01-17",
   founder: [
     { "@type": "Person", name: "Vincent Paul Lim Oo", jobTitle: "President & CEO" },
@@ -107,6 +118,17 @@ export const organizationJsonLd = {
         name: "EV charger installation",
         serviceType: "EV charger installation",
         url: `${siteUrl}/services/ev-charging`,
+        areaServed: "Philippines",
+      },
+    },
+    {
+      "@type": "Offer",
+      itemOffered: {
+        "@type": "Service",
+        name: "Solar carport with EV chargers",
+        serviceType: "Solar carport EV charging station",
+        description:
+          "Solar carports that combine covered parking, on-site solar generation and AC/DC EV chargers for commercial sites, malls, offices and fleet depots.",
         areaServed: "Philippines",
       },
     },

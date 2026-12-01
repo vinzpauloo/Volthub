@@ -62,6 +62,11 @@ const blogContent: Record<string, { author?: string; date?: string; modifiedDate
     date: "2026-09-05",
     readingTime: "8 mins",
   },
+  "how-to-start-ev-charging-station-business-philippines": {
+    author: "VoltHub Energy Team",
+    date: "2026-12-01",
+    readingTime: "9 mins",
+  },
 };
 
 function truncateDescription(text: string, max = 155) {

@@ -52,7 +52,7 @@ export default function Home() {
       className={`flex flex-col w-full overflow-x-hidden theme-control-room ${manrope.variable}`}
     >
       <h1 className="sr-only">
-        Solar, Battery Storage and EV Charging Solutions in the Philippines
+        DOE-Accredited EV Charging Station Provider in the Philippines: Solar Carport EV Charging, EV Chargers, Charging Platform, Solar and Battery Storage
       </h1>
       <div className="cr-grain" aria-hidden="true" />
 

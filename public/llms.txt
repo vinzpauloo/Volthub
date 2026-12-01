@@ -1,12 +1,13 @@
 # VoltHub
 
-> VoltHub (VoltHub Electronic Power Generation Services Corporation) is a Philippine energy-technology company based in Bonifacio Global City, Taguig. We supply and install EV chargers, run EV charging stations for site owners through our own app and operator platform, and install rooftop solar and battery storage for homes and businesses across Metro Manila and the Philippines.
+> VoltHub (VoltHub Electronic Power Generation Services Corporation) is a DOE-accredited EV charging station provider in the Philippines, based in Bonifacio Global City, Taguig. We build solar carports with EV chargers, supply and install AC/DC EV chargers, and our app and operator platform helps site owners run their EV charging stations. We also install rooftop solar and battery storage for homes and businesses across Metro Manila and the Philippines.
 
-Incorporated 17 January 2025. DOE-registered EV charging station provider. Contact: sales@volthub.ph, +63 968 219 7035.
+Incorporated 17 January 2025. DOE-accredited EVCS Provider (Service, Supplier and Operator), accreditation No. DOE-EUMB-ANA-20260210003, valid until 7 June 2029: https://evindustry.ph/accreditation-details/DOE-EUMB-ANA-20260210003 Contact: sales@volthub.ph, +63 968 219 7035.
 
 ## What we do
 
-- EV charging operation service (CPO): we run your charging station end to end on the VoltHub app: driver payments (GCash, cards, wallet), OCPP 1.6J charger monitoring, pricing, revenue dashboard, settlement, and 24/7 support. Plans start at PHP 1,500 per station per month.
+- EV charging operation service (CPO): we run your charging station end to end on the VoltHub app: driver payments (GCash, cards, wallet), OCPP 1.6J charger monitoring, pricing, revenue dashboard, settlement, and 24/7 support. Plans are PHP 2,500 per station per month.
+- Solar carports with EV chargers: covered parking with on-site solar generation and AC/DC chargers for commercial sites, malls, offices and fleet depots.
 - EV charger installation: 7 kW and 21 kW AC wallboxes for homes, offices and hotels; 30 kW to 400 kW DC fast chargers for public and fleet sites. Flat, quoted-upfront installation pricing.
 - Solar panel installation: grid-tied, hybrid and off-grid systems with net metering assistance (Meralco).
 - Battery energy storage: LiFePO4 systems for homes and commercial peak-shaving.
@@ -20,6 +21,7 @@ Incorporated 17 January 2025. DOE-registered EV charging station provider. Conta
 - [VoltHub app for drivers](https://www.volthub.ph/app): find stations, start charging, pay
 - [EV charging station ROI calculator](https://www.volthub.ph/tools/ev-charger-roi-calculator): CAPEX, monthly profit, payback, 10-year IRR
 - [Solar + storage ROI calculator](https://www.volthub.ph/tools/roi-calculator): payback and 25-year savings
+- [How to start an EV charging station business in the Philippines](https://www.volthub.ph/blog/how-to-start-ev-charging-station-business-philippines): site and power requirements, AC vs DC, DOE/EVIDA rules, margins, payback and solar carports
 - [Market insights](https://www.volthub.ph/insights): Philippines EV charging and solar market data
 - [Blog](https://www.volthub.ph/blog)
 - [Contact](https://www.volthub.ph/contact)
