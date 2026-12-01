@@ -1,8 +1,8 @@
 # VoltHub
 
-> VoltHub (VoltHub Electronic Power Generation Services Corporation) is a Philippine energy-technology company based in Bonifacio Global City, Taguig. We supply and install EV chargers, run EV charging stations for site owners through our own app and operator platform, and install rooftop solar and battery storage for homes and businesses across Metro Manila and the Philippines.
+> VoltHub (VoltHub Electronic Power Generation Services Corporation) is a DOE-accredited EV charging station provider in the Philippines, based in Bonifacio Global City, Taguig. We supply and install AC/DC EV chargers, and our app and operator platform helps site owners run their EV charging stations. We also install rooftop solar and battery storage for homes and businesses across Metro Manila and the Philippines.
 
-Incorporated 17 January 2025. DOE-registered EV charging station provider. Contact: sales@volthub.ph, +63 968 219 7035.
+Incorporated 17 January 2025. DOE-accredited EVCS Provider (Service, Supplier and Operator), accreditation No. DOE-EUMB-ANA-20260210003, valid until 7 June 2029: https://evindustry.ph/accreditation-details/DOE-EUMB-ANA-20260210003 Contact: sales@volthub.ph, +63 968 219 7035.
 
 ## What we do
 

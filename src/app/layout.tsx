@@ -35,11 +35,15 @@ const openAiPixelId =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Solar, Battery & EV Charging Philippines | VoltHub",
+    default: "DOE-Accredited EV Charging Station Provider Philippines | VoltHub",
     template: "%s | VoltHub",
   },
-  description: "Cut power bills with solar, battery storage and EV charging across the Philippines. Custom systems for homes, businesses and off-grid sites.",
+  description: "VoltHub is a DOE-accredited EV charging station provider in the Philippines. We supply AC/DC chargers and the VoltHub platform that helps site owners run charging stations, plus solar and battery storage.",
   keywords: [
+    "EV charging company Philippines",
+    "EV charging station provider Philippines",
+    "EV charging station business Philippines",
+    "DOE accredited EVCS provider",
     "energy storage",
     "EV charging",
     "solar energy",
@@ -60,8 +64,8 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: siteUrl,
     siteName: "VoltHub Energy",
-    title: "Solar, Battery & EV Charging Philippines",
-    description: "Cut power bills with solar, battery storage and EV charging across the Philippines. Custom systems for homes, businesses and off-grid sites.",
+    title: "DOE-Accredited EV Charging Station Provider Philippines",
+    description: "VoltHub is a DOE-accredited EV charging station provider in the Philippines. We supply AC/DC chargers and the VoltHub platform that helps site owners run charging stations, plus solar and battery storage.",
     images: [
       {
         url: "/HomeBanner/banner1.png",
@@ -79,8 +83,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Solar, Battery & EV Charging Philippines",
-    description: "Cut power bills with solar, battery storage and EV charging across the Philippines.",
+    title: "DOE-Accredited EV Charging Station Provider Philippines",
+    description: "DOE-accredited EV charging station provider in the Philippines: chargers, charging platform, solar and battery storage.",
     images: ["/HomeBanner/banner1.png"],
     creator: "@VoltHubEnergy",
   },

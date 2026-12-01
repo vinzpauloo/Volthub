@@ -7,7 +7,7 @@ export default function WhoWeAreSection() {
         </h3>
         <p className="text-gray-700 leading-relaxed text-lg">
           <span className="font-bold text-gray-900">
-            Volthub Electric Power Generation Services Corporation
+            VoltHub Electronic Power Generation Services Corporation
           </span>{" "}
           is a progressive energy-technology company dedicated to advancing the
           future of clean power and sustainable transportation. We specialize in

@@ -21,10 +21,10 @@ function getProductById(_id: string): Product | undefined { return undefined; }
 
 // Company information knowledge base
 const companyInfo = {
-  name: "VoltHub Electric Power Generation Services Corporation",
+  name: "VoltHub Electronic Power Generation Services Corporation",
   established: "January 17, 2025",
   address: "High Street South Corporate Plaza Tower 2, 11th Ave, Bonifacio Global City, Taguig, Philippines",
-  description: "A forward-looking energy technology company specializing in EV charging infrastructure, solar power systems, and smart energy solutions.",
+  description: "A DOE-accredited EV charging station provider in the Philippines that supplies AC/DC EV chargers and the VoltHub platform that helps site owners run charging stations, and also installs solar and battery storage.",
   mission: "Building the blueprint for a cleaner energy economy. We provide end-to-end services—from design, engineering, and installation to maintenance and system optimization—tailored for commercial, residential, and industrial clients.",
   services: [
     "EV charging infrastructure",

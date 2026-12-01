@@ -184,7 +184,7 @@ export const timelineEvents = [
   {
     period: "January 2025 – Incorporation",
     description:
-      "Volthub Electric Power Generation Services Corporation was officially incorporated on January 17, 2025 in Taguig City, Philippines. The company was founded by David Zhang, Vincent Paul Lim Oo, and Atty. Maria Evita R. Igot, combining expertise in energy systems, finance, and technology.",
+      "VoltHub Electronic Power Generation Services Corporation was officially incorporated on January 17, 2025 in Taguig City, Philippines. The company was founded by David Zhang, Vincent Paul Lim Oo, and Atty. Maria Evita R. Igot, combining expertise in energy systems, finance, and technology.",
   },
   {
     period: "Early 2025 – Strategic Planning & Partnerships",

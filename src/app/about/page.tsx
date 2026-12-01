@@ -15,9 +15,11 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.volthub.ph";
 
 export const metadata: Metadata = {
   title: "About VoltHub",
-  description: "Learn about VoltHub's mission to build a cleaner energy economy. Discover our history, values, leadership, and commitment to sustainable energy solutions.",
+  description: "VoltHub is a DOE-accredited EV charging station provider in the Philippines (No. DOE-EUMB-ANA-20260210003), supplying EV chargers and a charging platform for site owners, plus solar and battery storage.",
   keywords: [
     "about VoltHub",
+    "EV charging company Philippines",
+    "DOE accredited EV charging provider",
     "clean energy company",
     "energy storage",
     "EV charging",
@@ -32,7 +34,7 @@ export const metadata: Metadata = {
     url: `${siteUrl}/about`,
     siteName: "VoltHub Energy",
     title: "About VoltHub",
-    description: "Learn about VoltHub's mission to build a cleaner energy economy. Discover our history, values, leadership, and commitment to sustainable energy solutions.",
+    description: "VoltHub is a DOE-accredited EV charging station provider in the Philippines (No. DOE-EUMB-ANA-20260210003), supplying EV chargers and a charging platform for site owners, plus solar and battery storage.",
     images: [
       {
         url: "/HomeBanner/banner1.png",
@@ -45,7 +47,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "About VoltHub",
-    description: "Learn about VoltHub's mission to build a cleaner energy economy. Discover our history, values, leadership, and commitment to sustainable energy solutions.",
+    description: "VoltHub is a DOE-accredited EV charging station provider in the Philippines (No. DOE-EUMB-ANA-20260210003), supplying EV chargers and a charging platform for site owners, plus solar and battery storage.",
     images: ["/HomeBanner/banner1.png"],
     creator: "@VoltHubEnergy",
   },
