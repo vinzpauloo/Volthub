@@ -6,7 +6,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.volthub.ph";
 const pageUrl = `${siteUrl}/services/charging-operation`;
 const title = "EV Charging Operation Service Philippines";
 const description =
-  "Own the charger, let VoltHub run the business. Driver app, GCash and card payments, OCPP monitoring, revenue dashboard and settlement from ₱1,500 per station per month.";
+  "Own the charger, let VoltHub run the business. Driver app, GCash and card payments, OCPP monitoring, revenue dashboard and settlement ₱2,500 per station per month.";
 
 export const metadata: Metadata = {
   title,

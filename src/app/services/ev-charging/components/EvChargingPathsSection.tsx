@@ -27,7 +27,7 @@ const paths = [
       "OCPP-enabled AC and DC chargers up to 400 kW",
       "Driver app, payments and monitoring",
       "Monthly settlement of charging revenue",
-      "Operation plans from ₱1,500 per station per month",
+      "Operation plans from ₱2,500 per station per month",
     ],
     cta: "See operation plans",
     href: "/services/charging-operation",

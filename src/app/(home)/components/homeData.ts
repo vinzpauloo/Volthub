@@ -686,7 +686,7 @@ export const faqs = [
   {
     question: "Can VoltHub run my charging station for me?",
     answer:
-      "Yes. Our charging operation service lists your station in the VoltHub app, handles payments, monitoring and driver support, and settles revenue to you monthly. Plans start at ₱1,500 per station per month, or connect an OCPP charger you already own.",
+      "Yes. Our charging operation service lists your station in the VoltHub app, handles payments, monitoring and driver support, and settles revenue to you monthly. Plans are ₱2,500 per station per month, or connect an OCPP charger you already own.",
   },
   {
     question: "How long does installation take?",

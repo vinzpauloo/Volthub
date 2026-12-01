@@ -6,7 +6,7 @@ Incorporated 17 January 2025. DOE-accredited EVCS Provider (Service, Supplier an
 
 ## What we do
 
-- EV charging operation service (CPO): we run your charging station end to end on the VoltHub app: driver payments (GCash, cards, wallet), OCPP 1.6J charger monitoring, pricing, revenue dashboard, settlement, and 24/7 support. Plans start at PHP 1,500 per station per month.
+- EV charging operation service (CPO): we run your charging station end to end on the VoltHub app: driver payments (GCash, cards, wallet), OCPP 1.6J charger monitoring, pricing, revenue dashboard, settlement, and 24/7 support. Plans are PHP 2,500 per station per month.
 - Solar carports with EV chargers: covered parking with on-site solar generation and AC/DC chargers for commercial sites, malls, offices and fleet depots.
 - EV charger installation: 7 kW and 21 kW AC wallboxes for homes, offices and hotels; 30 kW to 400 kW DC fast chargers for public and fleet sites. Flat, quoted-upfront installation pricing.
 - Solar panel installation: grid-tied, hybrid and off-grid systems with net metering assistance (Meralco).

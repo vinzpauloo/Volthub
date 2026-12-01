@@ -2,8 +2,8 @@ export const operationPlans = [
   {
     name: "Charger + App",
     badge: "Most popular",
-    price: "₱1,500",
-    priceValue: "1500",
+    price: "₱2,500",
+    priceValue: "2500",
     unit: "per station / month",
     fees: "5% commission on charging revenue · 2.5% app transaction fee",
     includes: [
@@ -22,8 +22,8 @@ export const operationPlans = [
   {
     name: "App only",
     badge: "Bring your own charger",
-    price: "₱2,000",
-    priceValue: "2000",
+    price: "₱2,500",
+    priceValue: "2500",
     unit: "per station / month",
     fees: "7% commission on charging revenue · ₱25,000 one-time onboarding",
     includes: [
