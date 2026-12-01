@@ -1667,6 +1667,90 @@ const blogContent: Record<string, { content: string; author?: string; date?: str
     author: "VoltHub Investment Team",
     date: "May 23, 2026",
     readingTime: "5 mins",
+  },  "how-to-start-ev-charging-station-business-philippines": {
+    content: `
+      <div class="intro-section">
+        <p class="lead-text">To start an EV charging station business in the Philippines, you need a site with a reliable electricity supply and steady traffic, the right mix of AC or DC chargers, a DOE-accredited EVCS provider to supply and install them, the LGU electrical permit or Certificate of Inspection, and a charging app and payment platform to sell electricity to drivers.</p>
+        <p>This guide is written by VoltHub, a DOE-accredited EV charging station provider (<a href="https://evindustry.ph/accreditation-details/DOE-EUMB-ANA-20260210003">Accreditation No. DOE-EUMB-ANA-20260210003</a>, Supplier, Service and Operator). The margins and payback periods below come from VoltHub partner stations, not from generic estimates.</p>
+      </div>
+
+      <div class="highlight-box">
+        <p><strong>Key numbers from VoltHub partner sites (2026):</strong></p>
+        <ul>
+          <li>Electricity cost: about ₱15–20 per kWh</li>
+          <li>Charging price to drivers: about ₱28–35 per kWh</li>
+          <li>Payback: about 4–6 months for AC stations and 3–5 months for DC fast-charging stations at sites with good utilization</li>
+          <li>Solar carport: around 30% lower electricity cost for the station</li>
+          <li>VoltHub platform fee: ₱2,500 per station per month</li>
+        </ul>
+      </div>
+
+      <h2>1. Choose your business model</h2>
+      <p>There are three common ways to enter the market:</p>
+      <ul>
+        <li><strong>Build and run it yourself:</strong> you buy the chargers, handle installation, software, payments, maintenance and customer support. Highest control, highest workload.</li>
+        <li><strong>Site owner + platform partner:</strong> you own the site and the chargers, and a provider like VoltHub supplies the hardware and the app and operator platform that helps you run the station. You keep the charging revenue; the platform handles payments, monitoring and settlement.</li>
+        <li><strong>Lease space to a network:</strong> a charging network installs and runs chargers on your property for rent or a revenue share. Lowest effort, but the smallest share of the margin.</li>
+      </ul>
+      <p>Most VoltHub partners choose the second model: they want to own the business and its revenue without building software and payment systems from scratch.</p>
+
+      <h2>2. Check your site and power supply</h2>
+      <p>The minimum requirement is a basic electrical supply that can carry the chargers you plan to install. Beyond that, the best sites have:</p>
+      <ul>
+        <li>Parking where cars already stop: malls, hotels, restaurants, offices, condominiums, gasoline stations and fleet depots</li>
+        <li>Visibility from a main road or highway, especially for DC fast charging</li>
+        <li>Room to expand: extra electrical capacity or a planned transformer upgrade</li>
+      </ul>
+      <p>Under the EVIDA (Republic Act No. 11697), buildings and establishments with 20 or more parking slots are required to dedicate at least 5% of them to EVs, so many commercial properties will need charging capacity anyway.</p>
+
+      <h2>3. AC or DC chargers?</h2>
+      <table>
+        <thead>
+          <tr><th></th><th>AC chargers</th><th>DC fast chargers</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Typical power</td><td>7–21 kW</td><td>30–400 kW</td></tr>
+          <tr><td>Best for</td><td>Hotels, offices, condos, malls where drivers stay 2+ hours</td><td>Highways, gasoline stations, fleet depots, quick stops</td></tr>
+          <tr><td>Investment</td><td>Lower</td><td>Higher, often needs more electrical capacity</td></tr>
+          <tr><td>Typical payback at VoltHub partner sites</td><td>About 4–6 months</td><td>About 3–5 months</td></tr>
+        </tbody>
+      </table>
+      <p>DC stations cost more but sell far more energy per day, which is why they can pay back faster at busy sites. AC stations are cheaper to start and work well where cars stay parked for hours.</p>
+
+      <h2>4. Understand the rules: DOE and EVIDA</h2>
+      <ul>
+        <li><strong>EVIDA (RA 11697)</strong> is the main law for EVs and charging stations. It defines charging station providers as entities accredited by the DOE that sell, construct, install, maintain, own or operate charging stations for a fee.</li>
+        <li><strong>DOE Department Circular DC2023-05-0011</strong> sets the guidelines for EVCS Provider accreditation and the registration of charging stations.</li>
+        <li><strong>DOE Department Circular DC2023-05-0010</strong> requires accredited EVCS Provider – Operators to unbundle their charging fees.</li>
+        <li><strong>LGU requirements:</strong> the local building official handles the electrical permit or Certificate of Inspection for the installation.</li>
+      </ul>
+      <p>Working with an accredited provider that covers supply, installation and operation means one company is accountable for each accredited part of the project. You can verify any provider on the <a href="https://evindustry.ph/">DOE EV Industry Portal</a>.</p>
+
+      <h2>5. Do the math: margin and payback</h2>
+      <p>Your gross margin is the charging price minus your electricity cost. At VoltHub partner sites that is about ₱28–35 minus ₱15–20, or roughly <strong>₱8–20 per kWh</strong>, before platform and transaction fees.</p>
+      <p><em>Illustrative example:</em> a DC station that sells 200 kWh per day at a ₱12 per kWh margin earns about ₱2,400 per day, or about ₱72,000 per month, before the platform fee. Your real numbers depend on traffic, charger power and pricing.</p>
+      <p>Payback depends on the cost of the chargers, installation and electrical work, how many hours a day the chargers are used, your electricity rate and your price. Use VoltHub's <a href="/tools/ev-charger-roi-calculator">EV charging station ROI calculator</a> to model your own site, then ask for a site-specific quote.</p>
+
+      <h2>6. Cut electricity cost with a solar carport</h2>
+      <p>Electricity is the biggest running cost of a charging station. A solar carport combines covered parking with on-site solar generation and EV chargers underneath. VoltHub estimates that one solar carport system can lower a station's electricity cost by around 30%, which raises the margin on every kWh you sell and gives drivers shade while they charge.</p>
+
+      <h2>7. Run the station: app, payments and support</h2>
+      <p>Once the chargers are live, you need drivers to find them, pay, and get help when something goes wrong. The VoltHub platform covers this for <strong>₱2,500 per station per month</strong>:</p>
+      <ul>
+        <li>Station listed in the VoltHub driver app (iOS and Android)</li>
+        <li>Driver payments through GCash, cards and the VoltHub wallet</li>
+        <li>Remote OCPP monitoring and fault alerts</li>
+        <li>Revenue dashboard and monthly settlement to your bank account</li>
+        <li>Driver and site support</li>
+      </ul>
+      <p>See how it works on the <a href="/services/charging-operation">EV charging station operation</a> page.</p>
+
+      <h2>Start your charging station with VoltHub</h2>
+      <p>Send us your site location, parking count and electrical details, and VoltHub will recommend the charger mix, estimate your payback and quote the full project, from chargers and solar carports to the operating platform. <a href="/contact?subject=quote&interest=charging-operation">Request a site assessment</a>.</p>
+    `,
+    author: "VoltHub Energy Team",
+    date: "December 1, 2026",
+    readingTime: "9 mins",
   },
 };
 

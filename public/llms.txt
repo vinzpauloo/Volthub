@@ -21,6 +21,7 @@ Incorporated 17 January 2025. DOE-accredited EVCS Provider (Service, Supplier an
 - [VoltHub app for drivers](https://www.volthub.ph/app): find stations, start charging, pay
 - [EV charging station ROI calculator](https://www.volthub.ph/tools/ev-charger-roi-calculator): CAPEX, monthly profit, payback, 10-year IRR
 - [Solar + storage ROI calculator](https://www.volthub.ph/tools/roi-calculator): payback and 25-year savings
+- [How to start an EV charging station business in the Philippines](https://www.volthub.ph/blog/how-to-start-ev-charging-station-business-philippines): site and power requirements, AC vs DC, DOE/EVIDA rules, margins, payback and solar carports
 - [Market insights](https://www.volthub.ph/insights): Philippines EV charging and solar market data
 - [Blog](https://www.volthub.ph/blog)
 - [Contact](https://www.volthub.ph/contact)
