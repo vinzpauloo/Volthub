@@ -518,14 +518,19 @@ export const resources = [
   },
   {
     slug: "ev-charger-suppliers-philippines",
-    seoTitle: "EV Charger Suppliers Philippines: Verified 2026 Guide",
-    title: "EV Charger Suppliers and Providers in the Philippines",
+    seoTitle: "EV Charging Companies Philippines: Verified 2026 List",
+    title: "EV Charging Companies and Charger Suppliers in the Philippines",
     description:
       "A source-backed 2026 directory of EV charger suppliers, installers, and charging-network operators in the Philippines, with services, equipment, and DOE verification guidance.",
     type: "Guide",
     image: "/Blog/ev-charger-charging-in-progress.webp",
     imageAlt: "EV charger supplied, installed, and operated in the Philippines",
     faqs: [
+      {
+        question: "What are the EV charging companies in the Philippines?",
+        answer:
+          "EV charging companies in the Philippines include VoltHub, ACMobility, CITA EV Charger, EVOxCharge, InterCharge, Solarius EV Charging, and Supernova. Their roles differ: some sell charger hardware, some install and maintain chargers, and some operate public charging networks or apps. VoltHub is DOE-accredited as a Supplier, Service provider, and Operator, and also builds solar carports with EV chargers.",
+      },
       {
         question: "Who supplies EV chargers in the Philippines?",
         answer:

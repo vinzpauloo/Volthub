@@ -12,7 +12,7 @@ export default function OverviewSection() {
           VoltHub Electronic Power Generation Services Corporation
         </span>{" "}
         (VoltHub.PH) is a DOE-accredited EV charging station provider in the
-        Philippines. We supply AC and DC EV chargers and the VoltHub app and
+        Philippines. We build solar carports with EV chargers, supply AC and DC EV chargers and the VoltHub app and
         operator platform that helps site owners and partners run their EV
         charging stations, from driver payments and charger monitoring to
         pricing, revenue reports and settlement. We also install solar and
