@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VoltHub EV charging landing page</title>
+<meta name="claude:search" content="A mobile-first landing page for Facebook ad traffic that sells VoltHub EV chargers with installation in the Philippines: a featured AC 7 kW wall charger in black or white and a DC 60 kW dual charger, both with SRP prices, plus a solar carport option, a secondary Operation Partner program, FAQ and a two-step quote form wired to email leads to David through Web3Forms on the live website (www.volthub.ph/landingpage), with Meta Pixel and Google Ads lead conversion, with Meta Pixel and Google Ads lead events that only fire on the live website. Clean, premium light design with large product photography, Geist type and dark brand green buttons.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/landingpage/hero-black.jpg">
+<meta name="description" content="VoltHub EV chargers for homes and businesses in the Philippines. AC 7 kW and DC 60 kW chargers, supplied and installed. Get a quote.">
+<link rel="canonical" href="https://www.volthub.ph/landingpage">
+<meta name="robots" content="noindex">
+<style>
+/* Radius rule: buttons, chips and swatches are pills; photos and panels use --r; text inputs use 14px. */
+:root{
+--bg:#ffffff;--tint:#f5f5f7;--ink:#131615;--mute:#5b625f;--line:#e3e5e3;
+--acc:#127C39;--acc-h:#0e672f;--dark:#101312;--dmute:#a3aba7;--dline:#262b29;
+--r:22px;--w:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.w{max-width:var(--w);margin:0 auto;padding:0 20px}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:1.05}
+h2{font-size:clamp(32px,4.6vw,52px)}
+h3{font-size:clamp(24px,2.6vw,32px);letter-spacing:-.025em}
+.sub{color:var(--mute);font-size:clamp(17px,1.6vw,19px);max-width:56ch;margin-top:16px}
+.num{font-variant-numeric:tabular-nums;letter-spacing:-.035em}
+section{padding:88px 0}
+@media(min-width:900px){section{padding:120px 0}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;font:600 16px/1 "Geist",sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s,border-color .2s,transform .15s;white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn-p{background:var(--acc);color:#fff}
+.btn-p:hover{background:var(--acc-h)}
+.btn-s{background:transparent;color:var(--ink);border-color:#c9cdca}
+.btn-s:hover{border-color:var(--ink)}
+.btn-sm{min-height:44px;padding:0 20px;font-size:15px}
+:focus-visible{outline:2.5px solid var(--acc);outline-offset:3px}
+
+/* preview + header */
+.preview{background:#fff4cf;color:#4a3a00;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.82);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid rgba(19,22,21,.06)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:24px}
+header nav{display:none;gap:30px;font-size:15px;color:var(--mute)}
+header nav a{text-decoration:none}
+header nav a:hover{color:var(--ink)}
+@media(min-width:860px){header nav{display:flex}}
+
+/* hero */
+.hero{background:var(--tint);padding:40px 0 0;overflow:hidden}
+.hero .w{display:grid;gap:8px;align-items:center}
+.hero h1{font-size:clamp(44px,7vw,80px);letter-spacing:-.045em;line-height:.98}
+.hero h1 span{display:block}
+.hero h1 span+span{color:#8a918d}
+.hero .sub{max-width:34ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-img{margin:0 -20px;justify-self:center;width:min(560px,100vw)}
+.hero-img img{width:100%;aspect-ratio:1;object-fit:cover}
+@media(min-width:900px){
+.hero{padding:0}
+.hero .w{grid-template-columns:1.05fr 1fr;min-height:min(680px,calc(100dvh - 100px))}
+.hero-img{margin:0}
+}
+
+/* products */
+.prod-head{max-width:720px}
+.prod{display:grid;gap:28px;margin-top:56px;align-items:center}
+.prod+.prod{margin-top:96px}
+.media{background:var(--tint);border-radius:var(--r);overflow:hidden;position:relative}
+.media img{width:100%;aspect-ratio:1;object-fit:cover;transition:opacity .25s}
+.media.tall img{aspect-ratio:4/5;object-position:50% 72%}
+.cap{font-size:13px;color:var(--mute);margin-top:10px}
+.swatch{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:14px;color:var(--mute)}
+.swatch button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 10px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:500 14px "Geist",sans-serif;color:var(--ink);cursor:pointer}
+.swatch button i{width:20px;height:20px;border-radius:50%;border:1px solid rgba(0,0,0,.18)}
+.swatch button[aria-pressed=true]{border-color:var(--ink)}
+.info .for{color:var(--mute);margin-top:10px;font-size:17px}
+.price{margin-top:26px;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px}
+.price b{font-size:clamp(40px,4.6vw,52px);font-weight:600}
+.price span{color:var(--mute);font-size:14px}
+.alt{font-size:15px;color:var(--mute);margin-top:6px}
+.alt strong{color:var(--ink);font-weight:600}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px;margin:30px 0 32px;padding-top:24px;border-top:1px solid var(--line)}
+.specs dt{font-size:13px;color:var(--mute)}
+.specs dd{font-size:16px;font-weight:500;margin-top:2px}
+.note{margin-top:64px;font-size:15px;color:var(--mute);max-width:70ch}
+@media(min-width:900px){
+.prod{grid-template-columns:1.15fr 1fr;gap:72px}
+.prod.rev .media-wrap{order:2}
+}
+
+/* dark band */
+.band{background:var(--dark);color:#f3f5f4}
+.band .w{display:grid;gap:48px;align-items:center}
+.band .sub{color:var(--dmute)}
+.inc{display:grid;gap:0 32px;margin-top:40px}
+.inc div{padding:18px 0;border-top:1px solid var(--dline)}
+.inc b{font-weight:600;display:block}
+.inc span{color:var(--dmute);font-size:15px}
+.band .media{background:#1a1e1c}
+@media(min-width:700px){.inc{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.band .w{grid-template-columns:1.2fr 1fr;gap:72px}}
+
+/* earnings */
+.earn{display:grid;gap:24px;margin-top:52px}
+.stat{background:var(--tint);border-radius:var(--r);padding:32px 28px}
+.stat .big{font-size:clamp(56px,8vw,96px);font-weight:600;line-height:1;margin-top:8px}
+.stat .lbl{font-size:15px;color:var(--mute)}
+.stat .rows{margin-top:28px;display:grid;gap:12px}
+.stat .rows p{display:flex;justify-content:space-between;gap:16px;font-size:15px;padding-top:12px;border-top:1px solid #e1e3e1}
+.stat .rows b{font-weight:600}
+.stat small{display:block;margin-top:20px;font-size:13px;color:var(--mute)}
+.reasons div{padding:24px 0;border-top:1px solid var(--line)}
+.reasons div:first-child{border-top:0;padding-top:4px}
+.reasons h3{font-size:22px}
+.reasons p{color:var(--mute);margin-top:6px}
+@media(min-width:900px){.earn{grid-template-columns:1.1fr 1fr;gap:72px;align-items:start}.stat{padding:44px 40px}}
+
+/* steps */
+.steps-sec{background:var(--tint)}
+.steps{display:grid;gap:28px;margin-top:52px;counter-reset:s}
+.step{border-top:1px solid #d9dcda;padding-top:20px}
+.step em{font-style:normal;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.step h3{font-size:21px;margin-top:6px}
+.step p{color:var(--mute);margin-top:6px;font-size:15px}
+.steps-sec .btn{margin-top:44px}
+@media(min-width:700px){.steps{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.steps{grid-template-columns:repeat(4,1fr);gap:32px}}
+
+/* solar */
+.solar{padding:0}
+.solar .frame{position:relative;min-height:520px;display:flex;align-items:flex-end;background:#1d2420 url(/landingpage/carport.jpg) center/cover no-repeat}
+.solar .frame::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,13,12,.05) 20%,rgba(10,13,12,.78) 100%)}
+.solar .w{position:relative;width:100%;padding-top:64px;padding-bottom:56px;color:#fff}
+.solar .big{font-size:clamp(56px,9vw,104px);font-weight:600;line-height:1;letter-spacing:-.045em;margin-top:18px}
+.solar .big+p{font-size:17px;color:#d7ddda}
+.solar .sub{color:#d7ddda}
+.solar .cap{padding:10px 20px 0;max-width:var(--w);margin:0 auto}
+@media(min-width:900px){.solar .frame{min-height:640px}.solar .w{padding-bottom:80px}}
+
+/* partner */
+.panel{background:var(--tint);border-radius:var(--r);padding:36px 24px;margin-top:8px}
+.figs{display:grid;gap:22px;margin:40px 0}
+.figs div{border-top:1px solid #dcdfdd;padding-top:16px}
+.figs b{display:block;font-size:clamp(32px,3.6vw,42px);font-weight:600}
+.figs span{color:var(--mute);font-size:15px}
+.fit{display:grid;gap:28px;margin-bottom:34px}
+.fit h3{font-size:17px;letter-spacing:-.01em;margin-bottom:8px}
+.fit li{list-style:none;padding:8px 0;color:var(--mute);font-size:15px;border-top:1px solid #e1e3e1}
+.panel small{display:block;margin-top:16px;font-size:13px;color:var(--mute)}
+@media(min-width:800px){.figs{grid-template-columns:repeat(3,1fr);gap:32px}.fit{grid-template-columns:1fr 1fr;gap:40px}.panel{padding:56px}}
+
+/* faq */
+.faq-sec .w{display:grid;gap:36px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font-weight:500;font-size:17px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;font-weight:400;color:var(--mute);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);padding:0 0 22px;max-width:62ch}
+@media(min-width:900px){.faq-sec .w{grid-template-columns:.8fr 1.2fr;gap:72px}}
+
+/* form */
+.form-sec{background:var(--tint)}
+.form-sec>.w{display:grid;gap:36px;align-items:start}
+.fbox{background:#fff;border-radius:var(--r);padding:28px 22px;box-shadow:0 1px 2px rgba(19,22,21,.04),0 18px 48px rgba(19,22,21,.07);scroll-margin-top:84px}
+.prog{display:flex;gap:6px;margin-bottom:24px}
+.prog i{flex:1;height:3px;border-radius:3px;background:#e6e8e6}
+.prog i.on{background:var(--ink)}
+.q{margin-bottom:22px}
+.ql,label.l{display:block;font-weight:500;font-size:15px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);font-size:15px;cursor:pointer;transition:border-color .15s,background .15s}
+.chip input:checked+span{border-color:var(--ink);background:var(--ink);color:#fff}
+.chip input:focus-visible+span{outline:2.5px solid var(--acc);outline-offset:2px}
+input[type=text],input[type=tel],input[type=email],select,textarea{width:100%;min-height:50px;border:1.5px solid #d4d8d5;border-radius:14px;padding:12px 14px;font:16px "Geist",sans-serif;color:var(--ink);background:#fff}
+input::placeholder,textarea::placeholder{color:#7b827e}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px rgba(18,124,57,.15)}
+textarea{min-height:92px;resize:vertical}
+.opt{color:var(--mute);font-weight:400}
+.two{display:grid;gap:0 16px}
+@media(min-width:620px){.two{grid-template-columns:1fr 1fr}}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:15px;margin:4px 0 20px;cursor:pointer}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--acc);flex:none}
+.err{display:none;color:#b42318;font-size:14px;margin:-6px 0 16px}
+.err.show{display:block}
+.fnav{display:flex;gap:10px;flex-wrap:wrap}
+.fnav .btn-p{flex:1}
+.btn:disabled{opacity:.6;cursor:wait}
+.privacy{font-size:13px;color:var(--mute);margin-top:14px}
+.done{text-align:center;padding:32px 8px}
+.done h3{font-size:26px}
+.done p{color:var(--mute);margin-top:10px}
+@media(min-width:900px){.form-sec>.w{grid-template-columns:.85fr 1.15fr;gap:72px}.fbox{padding:40px}}
+
+footer{padding:40px 0 120px;font-size:14px;color:var(--mute)}
+footer .w{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+@media(min-width:900px){footer{padding-bottom:48px}}
+
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 18px;border-radius:999px;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 30px rgba(19,22,21,.14);transition:transform .3s,opacity .3s}
+.sticky p{font-size:14px;font-weight:500}
+.sticky.hide{transform:translateY(140%);opacity:0;pointer-events:none}
+@media(min-width:900px){.sticky{display:none}}
+
+/* reveal: only hides content once JS has marked the page */
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.media img{transition:none}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<div class="preview" id="pv">Design preview. The form sends nothing here, only on the live website.</div>
+
+<header>
+<div class="w">
+<a href="#top" aria-label="VoltHub.PH home"><img src="/landingpage/logo-dark.png" alt="VoltHub.PH" width="128" height="26"></a>
+<nav aria-label="Page"><a href="#chargers">Chargers</a><a href="#included">Installation</a><a href="#partner">Partner program</a><a href="#faq">FAQ</a></nav>
+<a class="btn btn-p btn-sm" href="#quote">Get a quote</a>
+</div>
+</header>
+
+<section class="hero" id="top">
+<div class="w">
+<div>
+<h1><span>Charge at home.</span><span>Earn at your site.</span></h1>
+<p class="sub">AC and DC EV chargers, supplied and installed by VoltHub across the Philippines.</p>
+<div class="ctas">
+<a class="btn btn-p" href="#quote">Get a quote</a>
+<a class="btn btn-s" href="#chargers">See chargers</a>
+</div>
+</div>
+<div class="hero-img"><img src="/landingpage/hero-black.jpg" alt="VoltHub 7 kW AC wall charger in black with a lit V" width="1024" height="1024" fetchpriority="high"></div>
+</div>
+</section>
+
+<section id="chargers">
+<div class="w">
+<div class="prod-head rv">
+<h2>Two chargers. One for every kind of site.</h2>
+<p class="sub">Both are supplied, installed and set up by VoltHub. Prices shown are SRP, VAT exclusive.</p>
+</div>
+
+<div class="prod">
+<div class="media-wrap rv">
+<div class="media"><img id="acImg" src="/landingpage/ac-black-car.jpg" alt="VoltHub 7 kW AC wall charger in black, charging a white car" width="900" height="900" loading="lazy"></div>
+<div class="swatch" role="group" aria-label="Colour">
+<button type="button" data-c="black" aria-pressed="true"><i style="background:#1a1c1b"></i>Black</button>
+<button type="button" data-c="white" aria-pressed="false"><i style="background:#f4f5f4"></i>White</button>
+</div>
+</div>
+<div class="info rv">
+<h3>AC 7 kW Wall Charger</h3>
+<p class="for">For homes, condos, offices, hotels and restaurants.</p>
+<p class="price"><b class="num">₱27,499</b><span>SRP, VAT exclusive</span></p>
+<p class="alt"><strong>₱33,299</strong> for the OCPP version that connects to the VoltHub app.</p>
+<dl class="specs">
+<div><dt>Power</dt><dd>7 kW AC</dd></div>
+<div><dt>Mounting</dt><dd>Wall or post</dd></div>
+<div><dt>Finish</dt><dd>Black or white, lit V</dd></div>
+<div><dt>Best when parked</dt><dd>2 hours or more</dd></div>
+</dl>
+<a class="btn btn-p pick" href="#quote" data-kind="AC 7 kW">Get an AC quote</a>
+</div>
+</div>
+
+<div class="prod rev">
+<div class="media-wrap rv">
+<div class="media tall"><img src="/landingpage/station.jpg" alt="A VoltHub DC charger charging a car in a parking garage" width="900" height="1599" loading="lazy"></div>
+<p class="cap">Photo of a VoltHub DC charger on site. The 60 kW model may look different.</p>
+</div>
+<div class="info rv">
+<h3>DC 60 kW Dual Charger</h3>
+<p class="for">For gas stations, highway stops, fleet depots and busy retail.</p>
+<p class="price"><b class="num">₱640,575</b><span>SRP, VAT exclusive</span></p>
+<p class="alt">Charges two cars at once, for quick top-ups.</p>
+<dl class="specs">
+<div><dt>Power</dt><dd>60 kW DC</dd></div>
+<div><dt>Cables</dt><dd>Two, 5 m, European standard</dd></div>
+<div><dt>Output</dt><dd>200 to 1,000 V, up to 200 A</dd></div>
+<div><dt>Supply</dt><dd>380 V three-phase</dd></div>
+</dl>
+<a class="btn btn-p pick" href="#quote" data-kind="DC 60 kW Dual">Get a DC quote</a>
+</div>
+</div>
+
+<p class="note rv">Installation is quoted after a site review, because it depends on cable length and your power supply. Other AC and DC models are available on request.</p>
+</div>
+</section>
+
+<section class="band" id="included">
+<div class="w">
+<div class="rv">
+<h2>Supply, install and support. One team.</h2>
+<p class="sub">No separate supplier, electrician and software vendor to chase.</p>
+<div class="inc" id="inc"></div>
+</div>
+<div class="media rv"><img src="/landingpage/detail.jpg" alt="Close-up of the lit V on the black VoltHub charger" width="900" height="900" loading="lazy"></div>
+</div>
+</section>
+
+<section>
+<div class="w">
+<div class="rv" style="max-width:760px">
+<h2>For businesses, every kWh you sell earns a margin.</h2>
+<p class="sub">EV drivers need somewhere to charge. Your parking can be that place.</p>
+</div>
+<div class="earn">
+<div class="stat rv">
+<p class="lbl">Estimated gross margin per kWh</p>
+<p class="big num">₱8 to ₱20</p>
+<div class="rows">
+<p><span>You sell charging at</span><b class="num">₱28 to ₱35 / kWh</b></p>
+<p><span>Your electricity costs</span><b class="num">₱15 to ₱20 / kWh</b></p>
+</div>
+<small>Estimate only. Real figures depend on your tariff, the price you set and how often drivers charge.</small>
+</div>
+<div class="reasons rv" id="reasons"></div>
+</div>
+</div>
+</section>
+
+<section class="steps-sec">
+<div class="w">
+<h2 class="rv">How it works</h2>
+<div class="steps" id="steps"></div>
+<a class="btn btn-p rv" href="#quote">Get a quote</a>
+</div>
+</section>
+
+<section class="solar">
+<div class="frame" role="img" aria-label="Example photo of a solar carport over parking bays">
+<div class="w rv">
+<h2>Add a solar carport.</h2>
+<p class="sub">Shade for drivers, and panels that supply part of the power your chargers sell.</p>
+<p class="big num">About 30%</p>
+<p>lower station electricity cost</p>
+</div>
+</div>
+<p class="cap">Example photo of a solar carport. Ask for it with your quote.</p>
+</section>
+
+<section id="partner">
+<div class="w">
+<div class="panel rv">
+<h2>Become a VoltHub Operation Partner.</h2>
+<p class="sub">You invest in and own the station at your location. We supply the chargers and platform, and help you run it: pricing, payments, monitoring and support.</p>
+<div class="figs" id="pfigs"></div>
+<div class="fit">
+<div><h3>A good fit if</h3><ul><li>You have a location with basic electrical supply</li><li>You are ready to invest in the charging equipment</li></ul></div>
+<div><h3>Not a fit if</h3><ul><li>You want free hosting. Partners fund their own station.</li><li>You do not have access to a site yet</li></ul></div>
+</div>
+<a class="btn btn-s" href="#quote" id="partnerCta">I'm interested in partnering</a>
+<small>Payback figures are estimates and depend on how much your station is used.</small>
+</div>
+</div>
+</section>
+
+<section class="faq-sec" id="faq" style="padding-top:0">
+<div class="w">
+<h2 class="rv">Questions owners ask</h2>
+<div class="rv" id="faqList"></div>
+</div>
+</section>
+
+<section class="form-sec" id="quote">
+<div class="w">
+<div class="rv">
+<h2>Get a quote</h2>
+<p class="sub">Tell us about your property. It takes about a minute. A VoltHub engineer will call to review your site and power supply, then send a quote.</p>
+</div>
+<div class="fbox" id="fbox">
+<form id="lf" novalidate>
+<div class="prog"><i class="on"></i><i id="p2"></i></div>
+<div id="s1">
+<div class="q"><span class="ql">What kind of property is it?</span><div class="chips" id="cType"></div></div>
+<div class="q"><span class="ql">How many charging points are you thinking of?</span><div class="chips" id="cCount"></div></div>
+<div class="q"><span class="ql">Which charger interests you?</span><div class="chips" id="cKind"></div></div>
+<div class="q"><span class="ql">When do you want it running?</span><div class="chips" id="cWhen"></div></div>
+<p class="err" id="e1">Please answer each question to continue.</p>
+<div class="fnav"><button type="button" class="btn btn-p" id="next">Continue</button></div>
+</div>
+<div id="s2" hidden>
+<div class="two">
+<div class="q"><label class="l" for="fName">Full name</label><input type="text" id="fName" autocomplete="name"></div>
+<div class="q"><label class="l" for="fCo">Company or property name</label><input type="text" id="fCo" autocomplete="organization"></div>
+<div class="q"><label class="l" for="fMob">Mobile number</label><input type="tel" id="fMob" autocomplete="tel" placeholder="09XX XXX XXXX"></div>
+<div class="q"><label class="l" for="fMail">Email <span class="opt">(optional)</span></label><input type="email" id="fMail" autocomplete="email"></div>
+<div class="q"><label class="l" for="fCity">City or province of the site</label><input type="text" id="fCity" placeholder="e.g. Muntinlupa, Cebu City"></div>
+<div class="q"><label class="l" for="fRole">Your role</label>
+<select id="fRole"><option value="">Select one</option><option>Homeowner</option><option>Business owner</option><option>Property or facility manager</option><option>Investor or developer</option><option>Other</option></select></div>
+</div>
+<div class="q"><label class="l" for="fPow">What do you know about the site's power supply? <span class="opt">(optional)</span></label><textarea id="fPow" placeholder="e.g. 3-phase supply, transformer size, spare capacity"></textarea></div>
+<label class="check"><input type="checkbox" id="fPartner"><span>I'm also interested in the Operation Partner program</span></label>
+<p class="err" id="e2">Please fill in your name, mobile number, city and role.</p>
+<p class="err" id="e3">Sorry, your request did not go through. Please try again, or message us on Facebook.</p>
+<div class="fnav"><button type="button" class="btn btn-s" id="back">Back</button><button type="submit" class="btn btn-p" id="send">Send my request</button></div>
+<p class="privacy">We only use your details to contact you about your EV charging project.</p>
+</div>
+</form>
+<div class="done" id="done" hidden>
+<h3>Thanks, we have your details.</h3>
+<p>A VoltHub engineer will contact you to arrange your site review.</p>
+<p id="previewNote" style="font-size:13px;margin-top:18px">(Preview only: nothing was sent. The form sends for real on volthub.ph.)</p>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="w">
+<img src="/landingpage/logo-dark.png" alt="VoltHub.PH" width="112" height="23">
+<span>EV chargers, installation and operations in the Philippines. volthub.ph</span>
+</div>
+</footer>
+
+<div class="sticky hide" id="sticky">
+<p>EV charger, supplied and installed</p>
+<a class="btn btn-p btn-sm" href="#quote">Get a quote</a>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+/* Settings. formKey: Web3Forms access key for the inbox that gets the leads. googleAds: "AW-123456789", googleLabel: that conversion's label. */
+const CFG={formKey:'b0b49969-2582-4c4c-9c1d-a9e3736802c2',pixel:'1668104927560679',googleAds:'AW-18143858726',googleLabel:'AHm_CLHR9tMcEKag1ctD',ga4:''};
+/* The form sends on any real https host (not this claude.ai preview). Ad tracking only runs on volthub.ph, so preview tests never count. */
+const TRACK=/(^|\.)volthub\.ph$/.test(location.hostname);
+const LIVE=!/(^|\.)(claude\.ai|claudeusercontent\.com|claude\.site)$/.test(location.hostname)&&location.protocol==='https:';
+if(LIVE){const pv=document.getElementById('pv');if(pv)pv.remove()}
+const addJs=src=>{const t=document.createElement('script');t.async=true;t.src=src;document.head.appendChild(t)};
+if(TRACK&&CFG.pixel){
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(window,document);
+addJs('https://connect.facebook.net/en_US/fbevents.js');
+fbq('init',CFG.pixel);fbq('track','PageView');
+}
+const gId=CFG.googleAds||CFG.ga4;
+if(TRACK&&gId){
+window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+addJs('https://www.googletagmanager.com/gtag/js?id='+gId);
+gtag('js',new Date());if(CFG.googleAds)gtag('config',CFG.googleAds);if(CFG.ga4)gtag('config',CFG.ga4);
+}
+function track(ev,lead){
+if(!TRACK)return;
+const fb=window.fbq,g=window.gtag;
+if(ev==='step1'){fb&&fb('trackCustom','QuoteStarted');g&&g('event','begin_quote');}
+if(ev==='lead'){
+fb&&fb('track','Lead',{content_name:lead.charger,content_category:lead.property_type});
+if(g){g('event','generate_lead',{charger:lead.charger,property_type:lead.property_type});
+if(CFG.googleAds&&CFG.googleLabel)g('event','conversion',{send_to:CFG.googleAds+'/'+CFG.googleLabel});}
+}
+if(ev==='cta'){fb&&fb('trackCustom','QuoteClick');g&&g('event','quote_click');}
+}
+document.querySelectorAll('a[href="#quote"]').forEach(a=>a.addEventListener('click',()=>track('cta')));
+const row=(a,fn)=>a.map(fn).join('');
+
+$('inc').innerHTML=row([
+['Site and power review','Parking layout, cable routes and available power, checked before you commit.'],
+['Charger supply','AC and DC chargers matched to your site and budget.'],
+['Installation and testing','Our engineers install, test and switch on your chargers.'],
+['Driver app and payments','Drivers find your station, start a session and pay in the VoltHub app.'],
+['Station dashboard','Charger status, sessions and earnings in one place.'],
+['Support after go-live','Help with troubleshooting, pricing and keeping chargers online.']
+],([h,p])=>`<div><b>${h}</b><span>${p}</span></div>`);
+
+$('reasons').innerHTML=row([
+['New income from your parking','Electricity sold through your chargers becomes a revenue line, on space you already have.'],
+['Drivers stay and spend','A charge takes from 20 minutes to a few hours. That is time spent in your shop, café or mall.'],
+['Get found in the app','Your station shows up for drivers looking for a charger nearby.']
+],([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`);
+
+$('steps').innerHTML=row([
+['Tell us about your site','Fill in the short form below. It takes about a minute.'],
+['Site and power review','A VoltHub engineer checks your location, parking and power supply.'],
+['Get your quote','Choose the chargers and installation, and add the app if you want it.'],
+['Install and go live','We install and test the chargers, and you start charging.']
+],([h,p],i)=>`<div class="step rv"><em>${i+1}</em><h3>${h}</h3><p>${p}</p></div>`);
+
+$('pfigs').innerHTML=row([
+['₱2,500','platform fee per station per month'],
+['4 to 6 months','estimated payback for AC stations'],
+['3 to 5 months','estimated payback for DC stations']
+],([b,s])=>`<div><b class="num">${b}</b><span>${s}</span></div>`);
+
+$('faqList').innerHTML=row([
+['What power supply do I need?','The 7 kW AC charger runs on a normal home or commercial supply. DC fast chargers need a 380 V three-phase supply. We check what your site has during the site review and tell you if an upgrade is needed.'],
+['Do I own the chargers?','Yes. When you buy from VoltHub, the chargers are yours. Operation Partners also own their station.'],
+['Do I need my own app or payment system?','No. The OCPP version connects to the VoltHub platform, so drivers can find your charger and pay in the VoltHub app.'],
+['How long does installation take?','It depends on your site, the number of chargers and any power work needed. You get a timeline with your quote.'],
+['Is the partner program free to join?','No. Operation Partners invest in their own station. VoltHub supplies the chargers and platform and helps you run it, for a monthly platform fee.'],
+['Which areas do you serve?','We work on projects across the Philippines. Tell us your city in the form and we will confirm.']
+],([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`);
+
+const chip=(name,opts)=>row(opts,o=>`<label class="chip"><input type="radio" name="${name}" value="${o}"><span>${o}</span></label>`);
+$('cType').innerHTML=chip('type',['Home','Condo','Office','Gas station','Mall or retail','Hotel or resort','Fleet depot','Restaurant or café','Other']);
+$('cCount').innerHTML=chip('count',['1','2 to 5','6 to 10','More than 10']);
+$('cKind').innerHTML=chip('kind',['AC 7 kW','DC 60 kW Dual','Both','Not sure yet']);
+$('cWhen').innerHTML=chip('when',['Within 3 months','3 to 6 months','6 to 12 months','Just exploring']);
+
+const f=$('lf'),s1=$('s1'),s2=$('s2');
+const val=n=>f.querySelector(`input[name=${n}]:checked`);
+$('next').addEventListener('click',()=>{
+const ok=['type','count','kind','when'].every(val);
+$('e1').classList.toggle('show',!ok);
+if(!ok)return;
+s1.hidden=true;s2.hidden=false;$('p2').classList.add('on');track('step1');
+$('fbox').scrollIntoView({block:'start'});
+$('fName').focus({preventScroll:true});
+});
+$('back').addEventListener('click',()=>{s2.hidden=true;s1.hidden=false;$('p2').classList.remove('on')});
+f.addEventListener('submit',async e=>{
+e.preventDefault();
+const ok=['fName','fMob','fCity','fRole'].every(id=>$(id).value.trim());
+$('e2').classList.toggle('show',!ok);
+if(!ok)return;
+const lead={
+property_type:val('type').value,charging_points:val('count').value,charger:val('kind').value,timeline:val('when').value,
+name:$('fName').value.trim(),company:$('fCo').value.trim(),mobile:$('fMob').value.trim(),email:$('fMail').value.trim(),
+city:$('fCity').value.trim(),role:$('fRole').value,power_supply:$('fPow').value.trim(),partner_interest:$('fPartner').checked?'Yes':'No',
+page:location.href
+};
+const btn=$('send');btn.disabled=true;btn.textContent='Sending...';$('e3').classList.remove('show');
+let sent=false;
+const realSend=CFG.formKey&&LIVE;
+if(realSend){
+try{
+const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+body:JSON.stringify(Object.assign({access_key:CFG.formKey,subject:'New quote request: '+lead.charger+', '+lead.city,from_name:'VoltHub landing page',replyto:lead.email||undefined},lead))});
+const j=await r.json().catch(()=>({}));
+sent=r.ok&&j.success!==false;
+}catch(err){sent=false}
+if(!sent){btn.disabled=false;btn.textContent='Send my request';$('e3').classList.add('show');return}
+}
+track('lead',lead);
+f.hidden=true;$('done').hidden=false;
+$('previewNote').hidden=!!realSend;
+$('fbox').scrollIntoView({block:'start'});
+});
+document.querySelectorAll('.pick').forEach(a=>a.addEventListener('click',()=>{const r=f.querySelector(`input[name=kind][value="${a.dataset.kind}"]`);if(r)r.checked=true}));
+$('partnerCta').addEventListener('click',()=>{$('fPartner').checked=true});
+
+/* colour swatch: fade out, swap the photo, fade in */
+const ac=$('acImg');
+document.querySelectorAll('.swatch button').forEach(b=>b.addEventListener('click',()=>{
+document.querySelectorAll('.swatch button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+const c=b.dataset.c,src='/landingpage/ac-'+c+'-car.jpg';
+if(ac.getAttribute('src')===src)return;
+ac.style.opacity=0;
+setTimeout(()=>{ac.src=src;ac.alt='VoltHub 7 kW AC wall charger in '+c+', charging a white car';ac.onload=()=>{ac.style.opacity=1}},180);
+}));
+new Image().src='/landingpage/ac-white-car.jpg';
+
+/* reveal sections as they enter the screen */
+const rv=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');rv.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(el.classList.contains('step')?([...el.parentNode.children].indexOf(el)*80):0)+'ms';rv.observe(el)});
+
+/* mobile bar: hidden while the hero or the form is on screen */
+const st=$('sticky'),state={};
+const io=new IntersectionObserver(es=>{es.forEach(x=>state[x.target.id]=x.isIntersecting);st.classList.toggle('hide',!!(state.quote||state.top))},{threshold:.1});
+io.observe($('quote'));io.observe($('top'));
+}
+</script>
+</body>
+</html>

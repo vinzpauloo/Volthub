@@ -25,6 +25,15 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async rewrites() {
+    return [
+      {
+        // Facebook ad landing page, a static page in public/landingpage
+        source: "/landingpage",
+        destination: "/landingpage/index.html",
+      },
+    ];
+  },
   async redirects() {
     return [
       {
